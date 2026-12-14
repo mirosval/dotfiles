@@ -17,7 +17,7 @@
   };
 
   perSystem = { pkgs, lib, ... }: {
-    packages = lib.optionalAttrs pkgs.stdenv.isLinux {
+    packages = lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux {
       noctalia = inputs.wrapper-modules.wrappers.noctalia-shell.wrap {
         inherit pkgs;
         settings = (builtins.fromJSON (builtins.readFile ./noctalia.json)).settings;

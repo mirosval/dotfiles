@@ -145,6 +145,7 @@ mv-out-of-way:
 	[ ! -e /etc/zshenv ] || mv /etc/zshenv /etc/zshenv.before-nix-darwin
 	[ ! -e /etc/bashrc ] || mv /etc/bashrc /etc/bashrc.before-nix-darwin
 	[ ! -e /etc/zshrc ] || mv /etc/zshrc /etc/zshrc.before-nix-darwin
+	[ ! -e ${HOME}/.zprofile ] || mv ${HOME}/.zprofile ${HOME}/.zprofile.before-nix-darwin
 
 .PHONY: dump-noctalia-settings
 dump-noctalia-settings:

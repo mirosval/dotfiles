@@ -164,7 +164,7 @@
   };
 
   perSystem = { pkgs, lib, ... }: {
-    packages = lib.optionalAttrs pkgs.stdenv.isLinux {
+    packages = lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux {
       niri = inputs.wrapper-modules.wrappers.niri.wrap {
         inherit pkgs;
         imports = [ self.wrappersModules.niri ];

@@ -95,7 +95,7 @@
       home.packages =
         with pkgs;
         [
-          pkgs-unstable.tmuxp
+          tmuxp
           fzf
         ]
         ++ (
